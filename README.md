@@ -1,13 +1,12 @@
 # Thunty Sai Balaji
 
-**B.Tech student · Third year, sixth semester**
+**B.Tech in Computer Science and Engineering · Artificial Intelligence and Machine Learning**  
+Parul University, Vadodara · Third year, sixth semester
 
-I’m preparing for campus placements. My public work includes an HTML and CSS prototype for a food-ordering interface.
+I’m preparing for campus placements and sharing my technical projects here.
 
 ## Featured project
 
 ### [Sundic Serves](https://github.com/Thuntysaibalaji/project)
 
-A static prototype with restaurant cards, a sample order summary, and a feedback form. The project README explains how to open it locally.
-
-**Technologies** · HTML, CSS
+A static food-ordering prototype built with **HTML and CSS**. It presents restaurant cards, a sample order summary, and a feedback form. The project README includes instructions for running it locally.
