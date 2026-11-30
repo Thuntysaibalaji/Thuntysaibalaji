@@ -1,16 +1,39 @@
-# Thunty Sai Balaji
+<h1 align="center">Thunty Sai Balaji</h1>
 
-**B.Tech in Computer Science and Engineering · Artificial Intelligence and Machine Learning**  
-Parul University, Vadodara · Third year, sixth semester
+<p align="center">
+  <strong>B.Tech in Computer Science and Engineering · AI &amp; ML</strong><br>
+  Parul University, Vadodara · Third year, sixth semester
+</p>
 
-I’m preparing for campus placements and sharing my technical projects here.
+<p align="center">
+  <a href="#campus-lost--found-matcher">Campus Lost &amp; Found Matcher</a> ·
+  <a href="#sundic-serves">Sundic Serves</a>
+</p>
 
-## Featured projects
+---
 
-### [Campus Lost & Found Matcher](campus-lost-found)
+## Campus Lost & Found Matcher
 
-A Python and Streamlit demo that ranks fictional found-item reports from a short description. It compares keyword overlap with TF-IDF, shows which words contributed to each match, and includes a reproducible evaluation.
+**Python · scikit-learn · Streamlit**
 
-### [Sundic Serves](https://github.com/Thuntysaibalaji/project)
+How can a search app tell two nearly identical found items apart? This demo ranks fictional campus reports and shows which words contributed to each match.
 
-A static food-ordering prototype built with **HTML and CSS**. It presents restaurant cards, a sample order summary, and a feedback form. The project README includes instructions for running it locally.
+> **Example search:** “Black folding umbrella with a red strap”  
+> **Top match:** Black umbrella found at the cafeteria. The report mentions a red wrist strap.
+
+| Ranking method | Correct item ranked first |
+| --- | ---: |
+| Keyword overlap | 12 / 14 |
+| TF-IDF with cosine similarity | 12 / 14 |
+
+Both methods missed queries that used different words for the same item. The project README includes the test cases, limitations, and instructions to run the app locally.
+
+[Explore the app and evaluation](https://github.com/Thuntysaibalaji/Thuntysaibalaji/tree/main/campus-lost-found)
+
+## Sundic Serves
+
+**HTML · CSS**
+
+A static food-ordering prototype with restaurant cards, a sample order summary, and a feedback form.
+
+[Explore the prototype](https://github.com/Thuntysaibalaji/project)
