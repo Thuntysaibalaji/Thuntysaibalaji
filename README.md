@@ -5,7 +5,11 @@ Parul University, Vadodara · Third year, sixth semester
 
 I’m preparing for campus placements and sharing my technical projects here.
 
-## Featured project
+## Featured projects
+
+### [Campus Lost & Found Matcher](campus-lost-found)
+
+A Python and Streamlit demo that ranks fictional found-item reports from a short description. It compares keyword overlap with TF-IDF, shows which words contributed to each match, and includes a reproducible evaluation.
 
 ### [Sundic Serves](https://github.com/Thuntysaibalaji/project)
 

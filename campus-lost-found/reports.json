@@ -1,0 +1,12 @@
+[
+  {"id":"f01","title":"Black umbrella","location":"Library","description":"Compact black folding umbrella with a wooden handle."},
+  {"id":"f02","title":"Black umbrella","location":"Cafeteria","description":"Black folding umbrella with a red wrist strap."},
+  {"id":"f03","title":"Steel water bottle","location":"Sports complex","description":"Silver stainless steel bottle with a green hiking sticker."},
+  {"id":"f04","title":"Steel water bottle","location":"Engineering block","description":"Silver stainless steel bottle with a blue rubber sleeve."},
+  {"id":"f05","title":"Wireless earbuds case","location":"Auditorium","description":"White charging case with a purple silicone cover."},
+  {"id":"f06","title":"Wireless earbuds case","location":"Bus stop","description":"White charging case with a yellow keyring."},
+  {"id":"f07","title":"Calculus notebook","location":"Engineering block","description":"Blue spiral notebook with calculus notes and a triangle doodle."},
+  {"id":"f08","title":"Calculus notebook","location":"Library","description":"Blue spiral notebook with calculus notes and a fox sticker."},
+  {"id":"f09","title":"Laptop charger","location":"Computer lab","description":"Black USB-C laptop charger with a braided cable and Velcro tie."},
+  {"id":"f10","title":"Laptop charger","location":"Library","description":"Black USB-C laptop charger with a plain cable and orange tape."}
+]
