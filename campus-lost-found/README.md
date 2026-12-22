@@ -31,3 +31,8 @@ Run `python evaluate.py` to reproduce the results on 14 labeled queries against 
 | TF-IDF | 12/14 | 12/14 |
 
 Both methods achieved the same score on this small, hand-written set. Both missed “navy rain shade with timber grip” for a wooden-handle umbrella and “power adapter with a woven cord” for a laptop charger. Those examples show a limitation of word overlap when a query uses different vocabulary. The set illustrates behavior and is too small to estimate real campus performance.
+
+
+## Automated tests
+
+Run `python -m unittest -v` from this folder to verify ranking, explanatory terms, unknown and empty queries, and the published evaluation on the fixed fictional dataset.

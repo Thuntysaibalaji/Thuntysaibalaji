@@ -1,39 +1,43 @@
-<h1 align="center">Thunty Sai Balaji</h1>
+# Thunty Sai Balaji
 
-<p align="center">
-  <strong>B.Tech in Computer Science and Engineering · AI &amp; ML</strong><br>
-  Parul University, Vadodara · Third year, sixth semester
-</p>
+**Computer Science & Engineering (AI/ML) undergraduate | Python & Full-stack Development**
 
-<p align="center">
-  <a href="#campus-lost--found-matcher">Campus Lost &amp; Found Matcher</a> ·
-  <a href="#sundic-serves">Sundic Serves</a>
-</p>
+Parul University, Vadodara · Expected graduation: 2028
 
----
+I am interested in building applications that connect machine learning with practical user problems. My current focus is Python, model evaluation, APIs, databases, and frontend development.
 
-## Campus Lost & Found Matcher
+## Featured projects
 
-**Python · scikit-learn · Streamlit**
+| Project | What it demonstrates | Status |
+| --- | --- | --- |
+| [Demand Forecast Lab](./demand-forecast-lab) | Time-series feature engineering, chronological holdout, baseline comparison, Ridge regression and an interactive Streamlit dashboard. | Working learning prototype |
+| [Campus Lost & Found Matcher](./campus-lost-found) | Explainable text retrieval with TF-IDF, cosine similarity, keyword baseline, and reproducible evaluation. | Working demo |
+| [Sundic Serves](https://github.com/Thuntysaibalaji/project) | Responsive food-ordering UI, searchable menu, JavaScript cart, INR totals and unit tests. | Working frontend prototype |
 
-How can a search app tell two nearly identical found items apart? This demo ranks fictional campus reports and shows which words contributed to each match.
+### Selected experiment results
 
-> **Example search:** “Black folding umbrella with a red strap”  
-> **Top match:** Black umbrella found at the cafeteria. The report mentions a red wrist strap.
+| Experiment | Result | Evaluation context |
+| --- | --- | --- |
+| Booking demand forecast | Ridge MAE **6.07** vs weekly naïve **10.04** bookings/day | 90-day time-ordered holdout, synthetic data |
+| Lost-and-found search | Both methods ranked the correct result first on **12/14** queries | Small, fictional report collection |
 
-| Ranking method | Correct item ranked first |
-| --- | ---: |
-| Keyword overlap | 12 / 14 |
-| TF-IDF with cosine similarity | 12 / 14 |
+Each project includes setup instructions, code, reproducible checks and limitations. The results describe demonstrations, not validated production performance.
 
-Both methods missed queries that used different words for the same item. The project README includes the test cases, limitations, and instructions to run the app locally.
+## Technical toolkit
 
-[Explore the app and evaluation](https://github.com/Thuntysaibalaji/Thuntysaibalaji/tree/main/campus-lost-found)
+- **Programming:** Python, JavaScript, HTML, CSS
+- **AI & data:** scikit-learn, pandas, NumPy, model evaluation, NLP retrieval
+- **Web & databases:** React, FastAPI, PostgreSQL, MongoDB, REST APIs (learning and project work)
+- **Engineering:** Git, GitHub, unit testing, reproducible experiments
 
-## Sundic Serves
+## Current development
 
-**HTML · CSS**
+- **SmartTrip** — travel planning application with a React frontend, FastAPI backend and PostgreSQL. Authentication features are under development.
+- **CricDNA** — planned AI cricket coaching system, starting with pose-based motion analysis and comparison; broader cricket roles are on the roadmap.
 
-A static food-ordering prototype with restaurant cards, a sample order summary, and a feedback form.
+These are ongoing projects; their source code is not currently published here.
 
-[Explore the prototype](https://github.com/Thuntysaibalaji/project)
+## Learning approach
+
+I use hands-on projects and AI-assisted development to learn implementations, evaluate behavior and understand trade-offs. I am interested in Python, AI/ML and software development internship opportunities.
+
