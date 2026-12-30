@@ -1,43 +1,40 @@
-# Thunty Sai Balaji
+# Hi, I'm Thunty Sai Balaji
 
-**Computer Science & Engineering (AI/ML) undergraduate | Python & Full-stack Development**
+**B.Tech Computer Science & Engineering (AI/ML) · Parul University · Class of 2028**
 
-Parul University, Vadodara · Expected graduation: 2028
+I build practical software and machine learning prototypes while studying algorithms, APIs, databases, and model evaluation.
 
-I am interested in building applications that connect machine learning with practical user problems. My current focus is Python, model evaluation, APIs, databases, and frontend development.
+## Featured work
 
-## Featured projects
-
-| Project | What it demonstrates | Status |
+| Project | Problem & engineering focus | Explore |
 | --- | --- | --- |
-| [Demand Forecast Lab](./demand-forecast-lab) | Time-series feature engineering, chronological holdout, baseline comparison, Ridge regression and an interactive Streamlit dashboard. | Working learning prototype |
-| [Campus Lost & Found Matcher](./campus-lost-found) | Explainable text retrieval with TF-IDF, cosine similarity, keyword baseline, and reproducible evaluation. | Working demo |
-| [Sundic Serves](https://github.com/Thuntysaibalaji/project) | Responsive food-ordering UI, searchable menu, JavaScript cart, INR totals and unit tests. | Working frontend prototype |
+| **FindBack** — Campus Lost & Found | Persistent lost/found reports, ranked item matching with explanations, private ownership claims, SQLite and a responsive web dashboard. | [Repository and setup](https://github.com/Thuntysaibalaji/FindBack) |
+| **Demand Forecast Lab** | Forecast simulated travel-booking demand with calendar and lag features, chronological evaluation, Ridge regression, a weekly baseline and an interactive Streamlit dashboard. | [Repository and results](https://github.com/Thuntysaibalaji/demand-forecast-lab) |
+| **Campus Lost & Found Matcher** | Compare TF-IDF and keyword retrieval on a small fictional item collection. Includes labeled evaluation and explanatory terms. | [NLP experiment](./campus-lost-found) |
+| **Sundic Serves** | Responsive food-ordering frontend with searchable menu, JavaScript cart, pricing logic and unit tests. | [Repository](https://github.com/Thuntysaibalaji/project) |
 
-### Selected experiment results
+### Evidence, not just claims
 
-| Experiment | Result | Evaluation context |
+| Experiment | Observed result | Context |
 | --- | --- | --- |
-| Booking demand forecast | Ridge MAE **6.07** vs weekly naïve **10.04** bookings/day | 90-day time-ordered holdout, synthetic data |
-| Lost-and-found search | Both methods ranked the correct result first on **12/14** queries | Small, fictional report collection |
+| FindBack | 8 automated tests passed locally | Unit and two-account HTTP integration checks |
+| Booking demand forecast | Ridge MAE **6.07** vs weekly naïve **10.04** bookings/day | Synthetic data; 90-day rolling one-day-ahead holdout |
+| Lost-and-found text retrieval | **12/14** top-one correct for both methods | Small, fictional labeled dataset; not a real-world benchmark |
 
-Each project includes setup instructions, code, reproducible checks and limitations. The results describe demonstrations, not validated production performance.
+![Synthetic booking-demand prediction and MAE comparison](https://raw.githubusercontent.com/Thuntysaibalaji/demand-forecast-lab/main/docs/holdout.png)
 
 ## Technical toolkit
 
-- **Programming:** Python, JavaScript, HTML, CSS
-- **AI & data:** scikit-learn, pandas, NumPy, model evaluation, NLP retrieval
-- **Web & databases:** React, FastAPI, PostgreSQL, MongoDB, REST APIs (learning and project work)
+- **Languages:** Python, JavaScript, HTML, CSS
+- **AI/ML & data:** scikit-learn, NumPy, pandas, NLP retrieval, model evaluation
+- **Web development:** React, FastAPI, REST APIs
+- **Databases:** SQLite, PostgreSQL, MongoDB
 - **Engineering:** Git, GitHub, unit testing, reproducible experiments
 
 ## Current development
 
-- **SmartTrip** — travel planning application with a React frontend, FastAPI backend and PostgreSQL. Authentication features are under development.
-- **CricDNA** — planned AI cricket coaching system, starting with pose-based motion analysis and comparison; broader cricket roles are on the roadmap.
+- **CricDNA** — video-based cricket coaching prototype using browser pose estimation and rule-based bowling-phase analysis. Working toward broader batting, bowling, fielding and wicketkeeping coaching; current prototype is private and not a validated biomechanics model.
+- **SmartTrip** — travel-planning application with React, FastAPI and PostgreSQL; in development.
 
-These are ongoing projects; their source code is not currently published here.
-
-## Learning approach
-
-I use hands-on projects and AI-assisted development to learn implementations, evaluate behavior and understand trade-offs. I am interested in Python, AI/ML and software development internship opportunities.
+I use AI-assisted development and hands-on practice to learn, test implementations, and understand trade-offs. I am interested in Python, AI/ML and software development internship opportunities.
 
